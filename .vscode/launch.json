@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run AssignmentTwo",
+      "request": "launch",
+      "mainClass": "AssignmentTwo",
+      "projectName": "A2-25258680_88050c6d",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
